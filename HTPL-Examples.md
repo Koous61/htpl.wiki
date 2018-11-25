@@ -1,5 +1,3 @@
-# Documentation
-
 ```xml
 <http>
     <!--any-code-->
