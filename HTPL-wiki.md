@@ -1,8 +1,116 @@
-
 # Documentation
 
 ```xml
 <http>
-    <var></var>
+    <!--any-code-->
 </http>
+```
+
+
+## Var
+```xml
+    <var name="a">5</var>
+```
+
+## Array
+```xml
+    <array name="ar">
+        <const value="1"/>
+        <const value="2"/>
+        <const value="'la'"/>
+    </array>
+```
+
+## Call function
+```xml
+   <call name="print">
+        <const value="1"/>
+        <val name="a"/>
+    </call>
+```
+
+## Create function
+```xml
+    <func name="foo" params="param param2">
+        <return>
+            <val name="param"/>
+            +
+            <val name="param"/>
+        </return>
+    </func>
+```
+
+## If
+```xml
+    <if>
+        <cond><val name="a"/> + <val name="b"/> < <const value="0"/></cond>
+        <if-true>
+            <call name="print">
+                <val name="a"/>
+                <val name="b"/>
+            </call>
+        </if-true>
+        <if-else>
+            <call name="print">
+                <val name="a"/>
+                <val name="b"/>
+            </call>
+        </if-else>
+    </if>
+```
+
+## While
+```xml
+    <while>
+        <cond>true</cond>
+        <while-body>
+            <call name="print">
+                <val name="a"/>
+                <val name="b"/>
+            </call>
+            <break/>
+        </while-body>
+    </while>
+```
+
+## For
+```xml
+    <for>
+        <for-range>
+            <var name="a"></var>
+            <in>
+                <val-array>
+                    <const value="0"/>
+                    <const value="1"/>
+                    <const value="2"/>
+                    <const value="3"/>
+                </val-array>
+            </in>
+        </for-range>
+        <for-body>
+            <call name="print">
+                <val name="a"/>
+                <val name="b"/>
+            </call>
+        </for-body>
+    </for>
+```
+
+```xml
+    <for>
+        <for-range>
+            <var name="a"></var>
+            <in>
+                <call name="range">
+                    <val name="a"/>
+                </call>
+            </in>
+        </for-range>
+        <for-body>
+            <call name="print">
+                <val name="a"/>
+                <val name="b"/>
+            </call>
+        </for-body>
+    </for>
 ```
