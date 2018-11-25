@@ -1,3 +1,5 @@
+Whole HTPL code must be placed within `<htpl>` tag.
+
 ```xml
 <http>
     <!--any-code-->
@@ -6,11 +8,17 @@
 
 
 ## Var
+
+`<var>` tag is used to declare variable with specified `name`.
+
 ```xml
     <var name="a">5</var>
 ```
 
 ## Array
+
+`<array>` allows to declare arrat with specified `name`.
+
 ```xml
     <array name="ar">
         <const value="1"/>
@@ -20,6 +28,9 @@
 ```
 
 ## Call function
+
+Simply call previously declared function.
+
 ```xml
    <call name="print">
         <const value="1"/>
@@ -28,6 +39,9 @@
 ```
 
 ## Create function
+
+Define user function. Each element within represents sequential operation.
+
 ```xml
     <func name="foo" params="param param2">
         <return>
@@ -39,6 +53,9 @@
 ```
 
 ## If
+
+If condition. Should contain `<cond>` statement.
+
 ```xml
     <if>
         <cond><val name="a"/> + <val name="b"/> < <const value="0"/></cond>
@@ -58,6 +75,9 @@
 ```
 
 ## While
+
+While loop. Should contain `<cond>` statement.
+
 ```xml
     <while>
         <cond>true</cond>
@@ -72,6 +92,9 @@
 ```
 
 ## For
+
+For each loop. Should contain `<for-range>` and `<for-body>` statements.
+
 ```xml
     <for>
         <for-range>
