@@ -1,9 +1,9 @@
 Whole HTPL code must be placed within `<htpl>` tag.
 
 ```xml
-<http>
+<htpl>
     <!--any-code-->
-</http>
+</htpl>
 ```
 
 
